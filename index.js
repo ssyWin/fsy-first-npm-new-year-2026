@@ -4,5 +4,5 @@ export function hello (){
 }
 
 export function hi (){
-    console.log('hi');
+    console.log('hi hi hi hi hi');
 }
